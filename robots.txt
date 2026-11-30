@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pepesworldc3.github.io/sitemap.xml
+Sitemap: https://pepesland.github.io/sitemap.xml
