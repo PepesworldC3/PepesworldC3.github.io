@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Pepe's World Cap3 — La Stazione Mega Luna</title>
+  <meta name="description" content="Un inseparabile, una stazione lunare dove il personale sparisce e un riflesso che fa di testa sua. Horror-comedy in 2.5D per PC e Android." />
+  <meta name="theme-color" content="#05060a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pepe's World Cap3" />
+  <meta property="og:description" content="Horror-comedy in 2.5D sulla Luna. / A 2.5D horror-comedy on the Moon." />
+  <meta property="og:image" content="https://pepesworldc3.github.io/img/og.jpg" />
+  <meta property="og:url" content="https://pepesworldc3.github.io/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" as="image" href="/img/shots/menu.webp" />
+  <script type="module" crossorigin src="/assets/index-BJdk-R_G.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-UWKqNJ2T.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="glitch-flash" aria-hidden="true"></div>
+  <img class="epep-crawler" src="/img/chars/epep.webp" alt="" aria-hidden="true" />
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Pepe's World Cap3">
+      <span class="brand-dot"></span><b>PEPE'S WORLD</b> <span>CAP3</span>
+    </a>
+    <nav class="links" id="links">
+      <a href="#story" data-i18n="nav.story">Storia</a>
+      <a href="#characters" data-i18n="nav.chars">Personaggi</a>
+      <a href="#worlds" data-i18n="nav.worlds">Mondi</a>
+      <a href="#making" data-i18n="nav.making">Come è fatto</a>
+      <a href="#download" class="nav-cta" data-i18n="nav.download">Scarica</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Lingua / Language">
+      <button type="button" data-lang="it" aria-pressed="true">IT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <img class="hero-poster" src="/img/shots/menu.webp" alt="" />
+        <canvas class="hero-3d" id="hero3d" aria-hidden="true"></canvas>
+        <div class="hero-shade"></div>
+      </div>
+      <div class="hero-content">
+        <p class="chapter" data-i18n="hero.chapter">Capitolo 1 — La Stazione Mega Luna</p>
+        <h1 class="logo" aria-label="Pepe's World Cap3">
+          <span class="logo-line" data-split>PEPE'S WORLD</span>
+          <span class="logo-cap" data-split>CAP3</span>
+        </h1>
+        <p class="tagline" data-i18n="hero.tagline">Un inseparabile, una stazione lunare dove il personale sparisce e un riflesso che ha deciso di fare di testa sua.</p>
+        <p class="genre" data-i18n="hero.genre">Horror-comedy in 2.5D · PC e Android</p>
+        <div class="cta-row">
+          <a class="btn btn-main" href="#download"><span data-i18n="hero.cta">Scarica il gioco</span></a>
+          <a class="btn btn-ghost" href="#story"><span data-i18n="hero.cta2">Scopri la storia</span></a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#story"><span data-i18n="hero.scroll">Scorri</span><i></i></a>
+    </section>
+
+    <!-- ===================== STORIA ===================== -->
+    <section class="section story" id="story">
+      <div class="wrap">
+        <p class="kicker reveal" data-i18n="story.kicker">La storia</p>
+        <h2 class="reveal" data-i18n="story.title">Benvenuti alla Mega Luna</h2>
+        <div class="story-grid">
+          <div class="story-text">
+            <p class="reveal type" data-i18n="story.p1"></p>
+            <p class="reveal type" data-i18n="story.p2"></p>
+            <p class="reveal type" data-i18n="story.p3"></p>
+            <p class="reveal type ominous" data-i18n="story.p4"></p>
+            <div class="chirp reveal">
+              <span class="chirp-name">Pepe</span>
+              <span class="chirp-text" data-i18n="story.quote">Cip?</span>
+              <span class="chirp-tr" data-i18n="story.quoteTr"></span>
+            </div>
+          </div>
+          <figure class="story-pic reveal">
+            <img src="/img/shots/moon-footprints.webp" alt="" loading="lazy" />
+            <img class="story-pepe" src="/img/chars/jova.webp" alt="Jovanotti" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PERSONAGGI ===================== -->
+    <section class="section chars" id="characters">
+      <div class="wrap">
+        <p class="kicker reveal" data-i18n="chars.kicker">Personaggi</p>
+        <h2 class="reveal" data-i18n="chars.title">Il cast</h2>
+        <p class="hint reveal" data-i18n="chars.hint"></p>
+        <div class="card-grid" id="cards"></div>
+      </div>
+    </section>
+
+    <!-- ===================== MONDI ===================== -->
+    <section class="section worlds" id="worlds">
+      <div class="wrap">
+        <p class="kicker reveal" data-i18n="worlds.kicker">Mondi</p>
+        <h2 class="reveal" data-i18n="worlds.title">Dalla Luna al reattore</h2>
+        <p class="hint reveal" data-i18n="worlds.hint"></p>
+      </div>
+      <div class="track-outer">
+        <div class="track" id="track"></div>
+      </div>
+      <div class="track-nav wrap">
+        <button type="button" class="round" id="prev" aria-label="&larr;">&larr;</button>
+        <div class="track-bar"><i id="trackBar"></i></div>
+        <button type="button" class="round" id="next" aria-label="&rarr;">&rarr;</button>
+      </div>
+    </section>
+
+    <!-- ===================== CARATTERISTICHE ===================== -->
+    <section class="section features" id="features">
+      <div class="wrap">
+        <p class="kicker reveal" data-i18n="feat.kicker">Il gioco</p>
+        <h2 class="reveal" data-i18n="feat.title">Spaventi veri, battute pessime</h2>
+        <div class="stats">
+          <div class="stat reveal"><b data-count="7">0</b><span data-i18n="feat.areas"></span></div>
+          <div class="stat reveal"><b data-count="10">0</b><span data-i18n="feat.shards"></span></div>
+          <div class="stat reveal"><b data-count="6">0</b><span data-i18n="feat.chars"></span></div>
+          <div class="stat reveal"><b data-count="0">0</b><span data-i18n="feat.models"></span></div>
+        </div>
+        <div class="feat-grid" id="feats"></div>
+      </div>
+    </section>
+
+    <!-- ===================== COME E' FATTO ===================== -->
+    <section class="section making" id="making">
+      <div class="wrap">
+        <p class="kicker reveal" data-i18n="make.kicker">Come è fatto</p>
+        <h2 class="reveal" data-i18n="make.title">Tutto costruito dal codice</h2>
+        <ol class="steps">
+          <li class="step reveal"><span class="num">01</span><div><h3 data-i18n="make.1.t"></h3><p data-i18n="make.1.d"></p></div></li>
+          <li class="step reveal"><span class="num">02</span><div><h3 data-i18n="make.2.t"></h3><p data-i18n="make.2.d"></p>
+            <figure class="goo-box"><canvas id="goo" width="560" height="220"></canvas><figcaption data-i18n="make.2.demo"></figcaption></figure></div></li>
+          <li class="step reveal"><span class="num">03</span><div><h3 data-i18n="make.3.t"></h3><p data-i18n="make.3.d"></p>
+            <div class="tex-strip"><img src="/img/shots/warehouse.webp" alt="" loading="lazy" /><img src="/img/shots/moon.webp" alt="" loading="lazy" /><img src="/img/shots/freezer.webp" alt="" loading="lazy" /></div></div></li>
+          <li class="step reveal"><span class="num">04</span><div><h3 data-i18n="make.4.t"></h3><p data-i18n="make.4.d"></p>
+            <div class="sound-row">
+              <button type="button" class="btn btn-sound" data-sound="pepe"><span class="wave"><i></i><i></i><i></i><i></i></span><span data-i18n="make.4.pepe"></span></button>
+              <button type="button" class="btn btn-sound evil" data-sound="epep"><span class="wave"><i></i><i></i><i></i><i></i></span><span data-i18n="make.4.epep"></span></button>
+              <span class="sound-status" id="soundStatus"></span>
+            </div></div></li>
+          <li class="step reveal"><span class="num">05</span><div><h3 data-i18n="make.5.t"></h3><p data-i18n="make.5.d"></p></div></li>
+          <li class="step reveal"><span class="num">06</span><div><h3 data-i18n="make.6.t"></h3><p data-i18n="make.6.d"></p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== DOWNLOAD ===================== -->
+    <section class="section download" id="download">
+      <div class="wrap">
+        <p class="kicker reveal" data-i18n="dl.kicker">Scarica</p>
+        <h2 class="reveal" data-i18n="dl.title">Porta Pepe sulla Luna</h2>
+        <div class="dl-grid">
+          <article class="dl-card reveal" data-dl="pc">
+            <div class="dl-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="26" rx="3" /><path d="M17 41h14M24 34v7" /></svg>
+            </div>
+            <h3 data-i18n="dl.pc.t">PC Windows</h3>
+            <p data-i18n="dl.pc.d"></p>
+            <span class="badge" data-badge></span>
+            <a class="btn btn-main dl-btn" data-dl-btn href="#download"><span data-i18n="dl.pc.btn">Scarica per PC</span></a>
+          </article>
+          <article class="dl-card reveal" data-dl="android">
+            <div class="dl-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><rect x="13" y="4" width="22" height="40" rx="4" /><path d="M21 38h6" /></svg>
+            </div>
+            <h3 data-i18n="dl.and.t">Android</h3>
+            <p data-i18n="dl.and.d"></p>
+            <span class="badge" data-badge></span>
+            <a class="btn btn-main dl-btn" data-dl-btn href="#download"><span data-i18n="dl.and.btn">Scarica per Android</span></a>
+          </article>
+        </div>
+        <p class="dl-note reveal" data-i18n="dl.note"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div class="foot-brand"><b>PEPE'S WORLD</b> <span>CAP3</span><p><span data-i18n="foot.by">creato da</span> <b>Only G4BB0</b></p></div>
+      <div class="foot-text">
+        <p data-i18n="foot.music"></p>
+        <p data-i18n="foot.disclaimer"></p>
+      </div>
+      <div class="foot-actions">
+        <div class="lang" role="group" aria-label="Lingua / Language">
+          <button type="button" data-lang="it" aria-pressed="true">IT</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="totop" href="#top" data-i18n="foot.top">Torna su</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Visualizzatore 3D dei personaggi -->
+  <div class="modal" id="viewer" role="dialog" aria-modal="true" aria-labelledby="viewerName" hidden>
+    <div class="modal-box">
+      <header class="modal-head">
+        <div><p class="kicker" id="viewerRole"></p><h3 id="viewerName"></h3></div>
+        <button type="button" class="round" id="viewerClose" data-i18n-attr="aria-label:viewer.close">&times;</button>
+      </header>
+      <div class="viewer-stage">
+        <canvas id="viewerCanvas"></canvas>
+        <div class="viewer-loading" id="viewerLoading"><span class="spin"></span><span data-i18n="viewer.loading"></span></div>
+        <p class="viewer-drag" data-i18n="viewer.drag"></p>
+      </div>
+      <div class="anim-row" id="animRow"></div>
+    </div>
+  </div>
+
+  <!-- Immagini ingrandite -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="round lb-close" id="lbClose" data-i18n-attr="aria-label:lightbox.close">&times;</button>
+    <figure><img id="lbImg" alt="" /><figcaption id="lbCap"></figcaption></figure>
+  </div>
+
+</body>
+</html>
