@@ -25,6 +25,15 @@
     <image:image><image:loc>https://pepesworldc3.github.io/img/chars/macco.webp</image:loc></image:image>
     <image:image><image:loc>https://pepesworldc3.github.io/img/chars/cetty.webp</image:loc></image:image>
     <image:image><image:loc>https://pepesworldc3.github.io/img/chars/etto.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://pepesworldc3.github.io/video/trailer-it.jpg</video:thumbnail_loc>
+      <video:title>Pepe's World Cap3 — Trailer ufficiale</video:title>
+      <video:description>Il trailer di Pepe's World Cap3, horror-comedy in 2.5D per PC e Android: la Luna, Jovanotti, la Stazione Mega Luna ed epep, il riflesso che fa di testa sua.</video:description>
+      <video:content_loc>https://pepesworldc3.github.io/video/trailer-it.mp4</video:content_loc>
+      <video:duration>81</video:duration>
+      <video:publication_date>2026-11-30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://pepesworldc3.github.io/en/</loc>
@@ -51,5 +60,14 @@
     <image:image><image:loc>https://pepesworldc3.github.io/img/chars/macco.webp</image:loc></image:image>
     <image:image><image:loc>https://pepesworldc3.github.io/img/chars/cetty.webp</image:loc></image:image>
     <image:image><image:loc>https://pepesworldc3.github.io/img/chars/etto.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://pepesworldc3.github.io/video/trailer-en.jpg</video:thumbnail_loc>
+      <video:title>Pepe's World Cap3 — Official trailer</video:title>
+      <video:description>The trailer for Pepe's World Cap3, a 2.5D horror-comedy for PC and Android: the Moon, Jovanotti, the Mega Luna Station and epep, the reflection with a mind of its own.</video:description>
+      <video:content_loc>https://pepesworldc3.github.io/video/trailer-en.mp4</video:content_loc>
+      <video:duration>81</video:duration>
+      <video:publication_date>2026-11-30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
 </urlset>
